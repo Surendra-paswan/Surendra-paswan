@@ -214,7 +214,7 @@ Explore my repositories to see my development work, academic projects, and pract
 ### 📸 Volunteering & Hackathon Moments
 
 <p align="center">
-  <img src="assets/achievements/Volunteer.jpeg" width="420" alt="Volunteering Activity" />
+ <img src="./Volunteer.jpeg" alt="Volunteer Achievement" width="400" />
 </p>
 
 <p align="center">
@@ -222,7 +222,7 @@ Explore my repositories to see my development work, academic projects, and pract
 </p>
 
 <p align="center">
-  <img src="assets/achievements/volunteer-code-first-2025-hackathon.jpeg" width="420" alt="Code First 2025 Hackathon" />
+ <img src="./volunteer-code-first-2025-hackathon.jpeg" alt="Code First 2025 Hackathon" width="400" />
 </p>
 
 <p align="center">
