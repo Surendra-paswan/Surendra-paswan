@@ -145,7 +145,7 @@ I enjoy transforming ideas into practical software solutions while following sof
 
 ### 👨‍💻 Software Development Intern
 
-**Nepal Mentor**
+**SolveeTech**
 
 *November 2025 – May 2026*
 
