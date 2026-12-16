@@ -1,250 +1,297 @@
-<!-- Typing Animation -->
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&color=00BFFF&center=true&vCenter=true&width=700&lines=Hi+👋+I'm+Surendra+Kumar+Pasi;Aspiring+Software+Engineer;ASP.NET+Core+%7C+React+Developer;Full+Stack+Web+Developer;Always+Learning+New+Technologies" />
+ <p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=27&duration=3000&color=00BFFF&center=true&vCenter=true&width=750&lines=Hi+👋+I'm+Surendra+Kumar+Pasi;Software+Developer;ASP.NET+Core+%7C+React+%7C+Node.js;Full+Stack+Web+Developer;Always+Learning+New+Technologies" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Surendra Kumar Pasi</h1>
 
 <h3 align="center">
-Aspiring Software Engineer | Full Stack Developer | ASP.NET Core & React Developer 🇳🇵
+  Software Developer | Full Stack Developer | ASP.NET Core & Node.js Developer 🇳🇵
 </h3>
 
 <p align="center">
-Passionate about building modern, scalable, and user-friendly web applications while continuously learning new technologies.
+  Building modern, scalable, and user-friendly web applications.
+  Passionate about software engineering and continuous learning.
 </p>
-
----
-
-# 🚀 About Me
-
-🎓 Bachelor's Student at **Kathmandu University – Radiant College**
-
-💻 Passionate about **Software Engineering** and **Web Development**
-
-🌱 Currently learning **Advanced ASP.NET Core, Clean Architecture, REST APIs, Entity Framework Core, and React**
-
-🛠️ Interested in developing scalable, secure, and high-performance web applications
-
-🚀 Love solving real-world problems through technology
-
-🎯 Goal: **Become a Senior Software Engineer and contribute to impactful software products**
-
----
-
-# 💼 Professional Summary
-
-I am an enthusiastic Software Developer with hands-on experience developing web applications using **ASP.NET Core**, **C#**, **React**, and **SQL Server**.
-
-I enjoy transforming ideas into practical software solutions and continuously improving my development skills through real-world projects, internships, and self-learning.
-
-I have experience working with:
-
-- RESTful APIs
-- Entity Framework Core
-- SQL Server
-- Git & GitHub
-- Unit Testing
-- Integration Testing
-- Full Stack Web Development
-
-I believe in writing **clean**, **maintainable**, and **scalable** code while following software engineering best practices.
-
----
-
-# 🌐 Connect With Me
 
 <p align="center">
-
-
-<a href="https://www.linkedin.com/in/surendra-paswan-1338ab351/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="https://github.com/Surendra-paswan" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://x.com/Surendrakuwl" target="_blank">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"/>
-</a>
-
-<a href="https://www.facebook.com/surendra.paswan.792371" target="_blank">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-</a>
-
+  <img src="https://komarev.com/ghpvc/?username=Surendra-paswan&label=Profile%20Views&color=00BFFF&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-# 💻 Tech Stack
+## 🚀 About Me
+
+- 🎓 Bachelor's Student at **Kathmandu University – Radiant College**
+- 💻 Software Developer interested in **Full Stack Web Development**
+- 🌱 Currently exploring **ASP.NET Core, Node.js, Express.js, React, TypeScript, and Clean Architecture**
+- 🔧 Experienced in developing RESTful APIs and responsive web applications
+- 🗄️ Interested in database design, authentication, and backend architecture
+- 🤝 Enjoy collaborating with developers and solving real-world problems
+- 🎯 Goal: Grow as a Software Engineer and contribute to impactful software products.
+
+---
+
+## 💼 Professional Summary
+
+I am a Software Developer with professional experience in developing web applications using **C#, ASP.NET Core, Entity Framework Core, React.js, JavaScript, TypeScript, and relational databases**.
+
+I have worked on backend API development, frontend integration, database operations, authentication, debugging, testing, and collaborative software development.
+
+I enjoy transforming ideas into practical software solutions while following software engineering principles and best practices.
+
+**Areas of Interest:**
+
+- Full Stack Web Development
+- Backend Development
+- RESTful API Development
+- Database Design and Management
+- Authentication and Authorization
+- Clean Architecture and Design Patterns
+- Unit Testing and Integration Testing
+- Software Engineering Best Practices
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/surendra-paswan-1338ab351/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Surendra-paswan">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://x.com/Surendrakuwl">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="https://www.facebook.com/surendra.paswan.792371">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+</p>
+
+---
+
+## 💻 Tech Stack
 
 ### Programming Languages
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=c,cpp,java,cs,python,js"/>
-
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,cs,python,js,ts" />
 </p>
 
-### Frontend
+### Frontend Development
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=html,css,react"/>
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite" />
 </p>
 
-### Backend
+### Backend Development
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=dotnet"/>
-
+  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express" />
 </p>
 
-### Database
+### Databases
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=mysql"/>
-
-SQL Server
-
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
 </p>
 
-### Tools & Technologies
+- Microsoft SQL Server
+
+### Development Tools
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,visualstudio"/>
-
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,visualstudio,postman,npm" />
 </p>
 
 ---
 
-# 📈 Technical Skills
+## 📈 Technical Skills
 
-| Skill | Level |
-|-------|-------|
-| HTML5 & CSS3 | ██████████ 90% |
-| JavaScript | █████████░ 85% |
-| React.js | ████████░░ 80% |
-| C# & ASP.NET Core | ████████░░ 85% |
-| REST API Development | ████████░░ 85% |
-| SQL Server | ████████░░ 80% |
-| Entity Framework Core | ███████░░░ 75% |
-| Git & GitHub | ████████░░ 80% |
-| Python | ███████░░░ 75% |
-| Java | ███████░░░ 75% |
-| C & C++ | ███████░░░ 75% |
-
----
-
-# 🚀 Featured Projects
-
-## 🌐 E-Commerce Web Application
-
-- Full Stack Development
-- Authentication & Authorization
-- Product Management
-- Admin Dashboard
-- SQL Server Database
+| Technology | Area of Expertise |
+|---|---|
+| C# | Object-Oriented Programming |
+| ASP.NET Core | Web API and MVC Development |
+| Entity Framework Core | ORM and Database Operations |
+| React.js | Component-Based UI Development |
+| JavaScript | ES6+ and Modern JavaScript |
+| TypeScript | Type-Safe Development |
+| Node.js | Backend Development |
+| Express.js | RESTful API Development |
+| SQL Server | Database Design and Queries |
+| PostgreSQL | Relational Database Management |
+| HTML5 & CSS3 | Responsive Web Design |
+| Git & GitHub | Version Control |
+| Testing | Unit and Integration Testing |
 
 ---
 
-## 👨‍🎓 Student Management System
+## 💼 Professional Experience
 
-- CRUD Operations
-- SQL Server
-- ASP.NET Core
-- Responsive UI
+### 💻 Junior Software Developer
+
+**Nexa Academy Pvt. Ltd. | Kathmandu, Nepal**
+
+*May 2026 – August 2026*
+
+- Developed and maintained web applications using ASP.NET Core, C#, Entity Framework Core, React, JavaScript, TypeScript, HTML, and CSS.
+- Designed and consumed RESTful APIs for application modules, including request validation, business logic, and database operations.
+- Built reusable React components, forms, tables, dashboards, and API-integrated responsive interfaces.
+- Worked with SQL Server and PostgreSQL for database design, queries, CRUD operations, and stored procedures.
+- Implemented authentication and role-based authorization using JWT and ASP.NET Core Identity.
+- Fixed defects, debugged applications, participated in code reviews, and supported testing and deployment.
+- Collaborated through Git-based source control and Agile/Scrum-style task management.
+
+### 👨‍💻 Software Development Intern
+
+**Nepal Mentor**
+
+*November 2025 – May 2026*
+
+- Worked with C#, ASP.NET Core Web API, MVC, and React on real-world software projects.
+- Gained practical experience in backend development and frontend integration.
+- Learned professional development practices through mentorship and code reviews.
+- Collaborated with team members and followed software development workflows.
+- Improved problem-solving, debugging, and software development skills.
 
 ---
 
-## 🔐 Authentication & Identity Management
+## 🚀 Projects
 
-- JWT Authentication
-- Role-Based Authorization
-- ASP.NET Core Identity
+Explore my repositories to see my development work, academic projects, and practical implementations.
 
----
+### 💈 Barber Management System
 
-## 📚 Learning Projects
+- Node.js and Express.js
+- PostgreSQL
+- RESTful API Development
+- Authentication and Database Integration
 
+### ⚙️ Users REST API
+
+- Node.js and Express.js
+- RESTful API Development
+- Middleware and Dependency Injection
+- Authentication and Authorization
+- Request Validation and Error Handling
+
+### 🎓 EduEvidence Nepal
+
+*An Evidence-Based Student Competency and Learning Progress Platform*
+
+- React.js and TypeScript
 - ASP.NET Core Web API
+- SQL Server
+- Student Competency Tracking
+- Evidence-Based Learning Assessment
+
+### 📚 Other Development Projects
+
+- ASP.NET Core Web API Applications
 - React Applications
-- Entity Framework Core
-- Clean Architecture
-- Design Patterns
-
----
-
-# 🏆 Experience
-
-### 💼 .NET Developer Intern
-
-- Developed ASP.NET Core applications
-- Built REST APIs
-- Worked with SQL Server
-- Used Git for version control
-- Performed Unit Testing
-- Performed Integration Testing
-
----
-
-# 📊 GitHub Stats
+- Student Management System
+- Authentication and Identity Management
+- E-Commerce Web Application
+- Clean Architecture Learning Projects
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Surendra-paswan&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Surendra-paswan&layout=compact&theme=tokyonight"/>
-
+  <a href="https://github.com/Surendra-paswan?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
+  </a>
 </p>
 
 ---
 
-# 🔥 GitHub Streak
+## 🏆 Achievements & Activities
+
+- 🥇 **First Prize – KU Radiant College Cricket Tournament**
+- 💻 **Code First 2025 Hackathon – Provincial Phase, Rupandehi**
+- 🚀 **.NET Conf 2026** – Professional Technology Event Participation
+- 🤝 **Plus Point** – Volunteering Activities
+- 🎓 Active participation in academic, technical, and extracurricular activities.
+
+### 📸 Volunteering & Hackathon Moments
 
 <p align="center">
+  <img src="assets/achievements/Volunteer.jpeg" width="420" alt="Volunteering Activity" />
+</p>
 
-<img src="https://streak-stats.demolab.com?user=Surendra-paswan&theme=tokyonight"/>
+<p align="center">
+  <b>🤝 Volunteering Activities – Plus Point</b>
+</p>
 
+<p align="center">
+  <img src="assets/achievements/volunteer-code-first-2025-hackathon.jpeg" width="420" alt="Code First 2025 Hackathon" />
+</p>
+
+<p align="center">
+  <b>💻 Code First 2025 Hackathon – Provincial Phase</b>
 </p>
 
 ---
 
-# 🐍 Contribution Snake
+## 📜 Certifications & Credentials
+
+I continuously invest in professional development and technical learning.
+
+<!-- Replace the examples below with your actual certifications and credential URLs. -->
+
+| Certification | Issuing Organization | Certificate |
+|---|---|---|
+| Certification Name | Organization | [View Certificate](YOUR_CERTIFICATE_URL) |
+| Certification Name | Organization | [View Certificate](YOUR_CERTIFICATE_URL) |
+| Certification Name | Organization | [View Certificate](YOUR_CERTIFICATE_URL) |
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Surendra-paswan&show_icons=true&theme=tokyonight&rank_icon=github" alt="GitHub Statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Surendra-paswan&layout=compact&theme=tokyonight" alt="Most Used Languages" />
 </p>
 
 ---
 
-# 🎯 2026 Goals
+## 🔥 GitHub Contribution Streak
 
-✅ Master ASP.NET Core
-
-✅ Master React
-
-✅ Learn Microservices
-
-✅ Learn Clean Architecture
-
-✅ Contribute to Open Source
-
-✅ Build Production-Level Full Stack Applications
-
-✅ Become a Senior Software Engineer
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Surendra-paswan&theme=tokyonight" alt="GitHub Streak" />
+</p>
 
 ---
 
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</p>
+
+---
+
+## 🎯 2027 Goals
+
+- [x] Gain practical ASP.NET Core development experience
+- [x] Gain professional software development experience
+- [x] Work with React.js in professional projects
+- [x] Start learning Node.js and Express.js
+- [ ] Master Advanced ASP.NET Core
+- [ ] Master Node.js and Express.js
+- [ ] Improve TypeScript skills
+- [ ] Learn Microservices Architecture
+- [ ] Master Clean Architecture and Design Patterns
+- [ ] Contribute to Open Source
+- [ ] Build Production-Level Full Stack Applications
+- [ ] Continue growing as a Software Engineer
+
+---
 
 <h3 align="center">
-
-⭐ Thanks for visiting my GitHub profile!
-
-I'm always learning, building, and improving. Feel free to explore my repositories and connect with me on LinkedIn.
-
+  ⭐ Thanks for Visiting My GitHub Profile!
 </h3>
+
+<p align="center">
+  I'm always learning, building, and improving.
+  Feel free to explore my repositories and connect with me on LinkedIn.
+</p>
