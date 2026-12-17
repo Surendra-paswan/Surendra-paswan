@@ -215,7 +215,8 @@ Explore my repositories to see my development work, academic projects, and pract
 - 💻 **Code First 2025 Hackathon – Provincial Phase, Rupandehi**
 - 🚀 **.NET Conf 2025** – Professional Technology Event Participation
 - 🚀 **.NET Conf 2026** – Professional Technology Event Participation
-- ☁️ **Microsoft Data Day** – Participation in Microsoft Data Day
+- ☁️ **Microsoft Data Day 2025** – Participation in Microsoft Data Day
+- ☁️ **Microsoft Data Day 2026** – Participation in Microsoft Data Day
 - 🤝 **Plus Point** – Volunteering Activities
 - 🎓 Active participation in academic, technical, and extracurricular activities.
 
@@ -236,20 +237,6 @@ Explore my repositories to see my development work, academic projects, and pract
 <p align="center">
   <b>💻 Code First 2025 Hackathon – Provincial Phase</b>
 </p>
-
----
-
-## 📜 Certifications & Credentials
-
-I continuously invest in professional development and technical learning.
-
-<!-- Replace the examples below with your actual certifications and credential URLs. -->
-
-| Certification | Issuing Organization | Certificate |
-|---|---|---|
-| Certification Name | Organization | [View Certificate](YOUR_CERTIFICATE_URL) |
-| Certification Name | Organization | [View Certificate](YOUR_CERTIFICATE_URL) |
-| Certification Name | Organization | [View Certificate](YOUR_CERTIFICATE_URL) |
 
 ---
 
