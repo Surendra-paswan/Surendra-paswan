@@ -176,16 +176,6 @@ Explore my repositories to see my development work, academic projects, and pract
 - Authentication and Authorization
 - Request Validation and Error Handling
 
-### 🎓 EduEvidence Nepal
-
-*An Evidence-Based Student Competency and Learning Progress Platform*
-
-- React.js and TypeScript
-- ASP.NET Core Web API
-- SQL Server
-- Student Competency Tracking
-- Evidence-Based Learning Assessment
-
 ### 📚 Other Development Projects
 
 - ASP.NET Core Web API Applications
@@ -203,11 +193,29 @@ Explore my repositories to see my development work, academic projects, and pract
 
 ---
 
+## 📜 Certifications & Professional Training
+
+| Certification | Description |
+|---|---|
+| 📊 **Tally ERP 9** | Computerized Accounting and Financial Management |
+| 💻 **Proficiency in Office Application (POA)** | MS Word, MS Excel, MS PowerPoint, Internet and Computer Applications |
+
+### 🎓 Certificate Gallery
+
+<p align="center">
+  <img src="./Tally-ERP-9.jpeg" alt="Tally ERP 9 Certificate" width="400" />
+  &nbsp;&nbsp;
+  <img src="./POA-Certificate.jpeg" alt="POA Certificate" width="400" />
+</p>
+---
+
 ## 🏆 Achievements & Activities
 
 - 🥇 **First Prize – KU Radiant College Cricket Tournament**
 - 💻 **Code First 2025 Hackathon – Provincial Phase, Rupandehi**
+- 🚀 **.NET Conf 2025** – Professional Technology Event Participation
 - 🚀 **.NET Conf 2026** – Professional Technology Event Participation
+- ☁️ **Microsoft Data Day** – Participation in Microsoft Data Day
 - 🤝 **Plus Point** – Volunteering Activities
 - 🎓 Active participation in academic, technical, and extracurricular activities.
 
